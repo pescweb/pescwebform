@@ -1,0 +1,28 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: A versão do manifesto deve ser igual à da tag
+        run: |
+          V=$(sed -n 's:.*<version>\(.*\)</version>.*:\1:p' src/pescwebform.xml | head -1)
+          [ "v$V" = "${GITHUB_REF_NAME}" ] || { echo "Manifesto=$V, tag=${GITHUB_REF_NAME}"; exit 1; }
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml
+      - run: sudo apt-get install -y libxml2-utils >/dev/null
+      - run: npm install --no-save jsdom && bash tests/run.sh
+      - run: bash build/build.sh
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/com_pescwebform-*.zip
+            dist/update.xml
+          generate_release_notes: true
