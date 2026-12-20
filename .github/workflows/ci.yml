@@ -1,0 +1,42 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mbstring, xml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Sintaxe PHP
+        run: find src -name '*.php' -print0 | xargs -0 -n1 php -l | grep -v '^No syntax errors' || true; ! find src -name '*.php' -print0 | xargs -0 -n1 php -l 2>&1 | grep -q 'Parse error'
+      - name: Sintaxe XML
+        run: sudo apt-get install -y libxml2-utils >/dev/null && find src -name '*.xml' -print0 | xargs -0 -n1 xmllint --noout
+      - name: Idiomas (leitura como o Joomla)
+        run: |
+          php -r 'foreach (glob("src/*/language/*/*.ini") as $f) { $r=@parse_ini_string(file_get_contents($f)); $n=preg_match_all("/^[A-Z0-9_]+=/m", file_get_contents($f)); if ($r===false || count($r)!==$n) { echo "ERRO $f\n"; exit(1);} }'
+      - name: Testes
+        run: |
+          npm install --no-save jsdom
+          bash tests/run.sh
+  package:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash build/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pescwebform-pacote
+          path: dist/
