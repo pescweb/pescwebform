@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="COM_PESCWEBFORM_VIEW_FORM_TITLE">
+		<message>COM_PESCWEBFORM_VIEW_FORM_DESC</message>
+		<fields name="request">
+			<fieldset name="request">
+				<field name="id" type="sql" label="COM_PESCWEBFORM_MENU_SELECT_FORM" description="COM_PESCWEBFORM_MENU_SELECT_FORM_DESC" query="SELECT id, title FROM #__pescwebform_forms WHERE state = 1 ORDER BY title" key_field="id" value_field="title" required="true" />
+			</fieldset>
+		</fields>
+	</layout>
+</metadata>

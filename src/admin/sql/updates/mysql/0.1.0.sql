@@ -1,0 +1,1 @@
+-- 0.1.0: versão inicial (o esquema é criado por install.mysql.utf8.sql)

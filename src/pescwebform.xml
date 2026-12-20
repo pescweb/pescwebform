@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+	<name>com_pescwebform</name>
+	<author>PescWeb</author>
+	<creationDate>2026-12</creationDate>
+	<copyright>(C) 2026 PescWeb - https://pescweb.com</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorUrl>https://pescweb.com</authorUrl>
+	<version>0.1.2</version>
+	<description>COM_PESCWEBFORM_XML_DESCRIPTION</description>
+	<namespace path="src">PescWeb\Component\PescWebForm</namespace>
+	<php_minimum>8.1</php_minimum>
+
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+		</sql>
+	</uninstall>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysql</schemapath>
+		</schemas>
+	</update>
+
+	<updateservers>
+		<server type="extension" name="PescWebForm" priority="1">https://pescweb.com/updates/pescwebform/update.xml</server>
+	</updateservers>
+
+	<files folder="site">
+		<folder>services</folder>
+		<folder>src</folder>
+		<folder>tmpl</folder>
+	</files>
+	<languages folder="site/language">
+		<language tag="pt-BR">pt-BR/com_pescwebform.ini</language>
+		<language tag="pt-BR">pt-BR/com_pescwebform.sys.ini</language>
+		<language tag="en-GB">en-GB/com_pescwebform.ini</language>
+		<language tag="en-GB">en-GB/com_pescwebform.sys.ini</language>
+	</languages>
+
+	<media destination="com_pescwebform" folder="media">
+		<filename>joomla.asset.json</filename>
+		<folder>css</folder>
+		<folder>img</folder>
+		<folder>js</folder>
+	</media>
+
+	<administration>
+		<menu link="option=com_pescwebform">COM_PESCWEBFORM</menu>
+		<submenu>
+			<menu link="option=com_pescwebform&amp;view=forms">COM_PESCWEBFORM_FORMS</menu>
+			<menu link="option=com_pescwebform&amp;view=submissions">COM_PESCWEBFORM_SUBMISSIONS</menu>
+			<menu link="option=com_config&amp;view=component&amp;component=com_pescwebform">COM_PESCWEBFORM_SETTINGS</menu>
+		</submenu>
+		<files folder="admin">
+			<filename>access.xml</filename>
+			<filename>config.xml</filename>
+			<folder>forms</folder>
+			<folder>services</folder>
+			<folder>sql</folder>
+			<folder>src</folder>
+			<folder>tmpl</folder>
+		</files>
+		<languages folder="admin/language">
+			<language tag="pt-BR">pt-BR/com_pescwebform.ini</language>
+			<language tag="pt-BR">pt-BR/com_pescwebform.sys.ini</language>
+			<language tag="en-GB">en-GB/com_pescwebform.ini</language>
+			<language tag="en-GB">en-GB/com_pescwebform.sys.ini</language>
+		</languages>
+	</administration>
+</extension>

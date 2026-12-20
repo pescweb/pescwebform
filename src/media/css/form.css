@@ -1,0 +1,8 @@
+.pwf .pwf-field{margin-bottom:1rem}
+.pwf .form-label{display:block;font-weight:600;margin-bottom:.35rem}
+.pwf .form-control,.pwf .form-select{width:100%;max-width:100%;padding:.45rem .75rem;border:1px solid #ccc;border-radius:4px;box-sizing:border-box}
+.pwf fieldset{border:0;padding:0;margin:0 0 1rem}
+.pwf legend{padding:0;font-weight:600}
+.pwf .form-check-inline{display:inline-flex;align-items:center;gap:.4rem;margin-right:1.25rem}
+.pwf .form-text{display:block;margin-top:.25rem;font-size:.85em;opacity:.75}
+.pwf .pwf-submit{margin-top:1rem}

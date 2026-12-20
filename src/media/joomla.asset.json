@@ -1,0 +1,40 @@
+{
+	"$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+	"name": "com_pescwebform",
+	"version": "0.1.2",
+	"description": "PescWebForm assets",
+	"license": "GPL-2.0-or-later",
+	"assets": [
+		{
+			"name": "com_pescwebform.builder",
+			"type": "script",
+			"uri": "com_pescwebform/builder.js",
+			"attributes": {
+				"defer": true
+			}
+		},
+		{
+			"name": "com_pescwebform.builder",
+			"type": "style",
+			"uri": "com_pescwebform/builder.css"
+		},
+		{
+			"name": "com_pescwebform.form",
+			"type": "style",
+			"uri": "com_pescwebform/form.css"
+		},
+		{
+			"name": "com_pescwebform.admin",
+			"type": "script",
+			"uri": "com_pescwebform/admin.js",
+			"attributes": {
+				"defer": true
+			}
+		},
+		{
+			"name": "com_pescwebform.admin",
+			"type": "style",
+			"uri": "com_pescwebform/admin.css"
+		}
+	]
+}

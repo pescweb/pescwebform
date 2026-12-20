@@ -1,0 +1,6 @@
+.pwf-donate{border-left:4px solid #e0a800;background:linear-gradient(90deg,rgba(255,193,7,.12),transparent)}
+.pwf-donate-heart{font-size:1.8rem;color:#d6336c;line-height:1}
+.pwf-pix code{word-break:break-all}
+.pwf-pix-code{display:inline-block;max-width:100%;font-size:.8rem}
+.pwf-pix-qr img{border:1px solid #ddd;border-radius:6px;background:#fff;padding:6px;image-rendering:pixelated}
+.pwf-donate .btn-info{color:#fff}

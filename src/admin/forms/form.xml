@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset name="main">
+		<field name="id" type="hidden" default="0" />
+		<field name="title" type="text" label="COM_PESCWEBFORM_FIELD_TITLE" required="true" maxlength="255" filter="string" />
+		<field name="state" type="list" label="JSTATUS" default="1" validate="options" filter="integer">
+			<option value="1">JPUBLISHED</option>
+			<option value="0">JUNPUBLISHED</option>
+		</field>
+		<field name="fields" type="hidden" filter="raw" />
+	</fieldset>
+
+	<fields name="params">
+		<fieldset name="email" label="COM_PESCWEBFORM_TAB_EMAIL">
+			<field name="email_to" type="text" label="COM_PESCWEBFORM_FIELD_EMAIL_TO" description="COM_PESCWEBFORM_FIELD_EMAIL_TO_DESC" filter="string" />
+			<field name="email_cc" type="text" label="COM_PESCWEBFORM_FIELD_EMAIL_CC" filter="string" />
+			<field name="email_bcc" type="text" label="COM_PESCWEBFORM_FIELD_EMAIL_BCC" filter="string" />
+			<field name="email_subject" type="text" label="COM_PESCWEBFORM_FIELD_EMAIL_SUBJECT" description="COM_PESCWEBFORM_FIELD_EMAIL_SUBJECT_DESC" filter="string" />
+			<field name="attach_to_email" type="radio" label="COM_PESCWEBFORM_FIELD_ATTACH" layout="joomla.form.field.radio.switcher" default="1" filter="integer">
+				<option value="0">COM_PESCWEBFORM_NO</option>
+				<option value="1">COM_PESCWEBFORM_YES</option>
+			</field>
+			<field name="send_autoresponse" type="radio" label="COM_PESCWEBFORM_FIELD_AUTORESPONSE" description="COM_PESCWEBFORM_FIELD_AUTORESPONSE_DESC" layout="joomla.form.field.radio.switcher" default="1" filter="integer">
+				<option value="0">COM_PESCWEBFORM_NO</option>
+				<option value="1">COM_PESCWEBFORM_YES</option>
+			</field>
+			<field name="autoresponse_subject" type="text" label="COM_PESCWEBFORM_FIELD_AUTORESPONSE_SUBJECT" filter="string" showon="send_autoresponse:1" />
+			<field name="autoresponse_message" type="textarea" label="COM_PESCWEBFORM_FIELD_AUTORESPONSE_MESSAGE" rows="4" filter="string" showon="send_autoresponse:1" />
+		</fieldset>
+
+		<fieldset name="messages" label="COM_PESCWEBFORM_TAB_MESSAGES">
+			<field name="submit_label" type="text" label="COM_PESCWEBFORM_FIELD_SUBMIT_LABEL" maxlength="80" filter="string" />
+			<field name="success_message" type="textarea" label="COM_PESCWEBFORM_FIELD_SUCCESS" rows="3" filter="string" />
+			<field name="redirect_url" type="url" label="COM_PESCWEBFORM_FIELD_REDIRECT" description="COM_PESCWEBFORM_FIELD_REDIRECT_DESC" filter="url" validate="url" />
+			<field name="rate_limit" type="number" label="COM_PESCWEBFORM_FIELD_RATE_LIMIT" description="COM_PESCWEBFORM_FIELD_RATE_LIMIT_DESC" default="5" min="0" filter="integer" />
+			<field name="captcha" type="radio" label="COM_PESCWEBFORM_FIELD_CAPTCHA" description="COM_PESCWEBFORM_FIELD_CAPTCHA_DESC" layout="joomla.form.field.radio.switcher" default="0" filter="integer">
+				<option value="0">COM_PESCWEBFORM_NO</option>
+				<option value="1">COM_PESCWEBFORM_YES</option>
+			</field>
+			<field name="show_credit" type="radio" label="COM_PESCWEBFORM_FIELD_SHOW_CREDIT" description="COM_PESCWEBFORM_FIELD_SHOW_CREDIT_DESC" layout="joomla.form.field.radio.switcher" default="0" filter="integer">
+				<option value="0">COM_PESCWEBFORM_NO</option>
+				<option value="1">COM_PESCWEBFORM_YES</option>
+			</field>
+		</fieldset>
+
+		<fieldset name="uploads" label="COM_PESCWEBFORM_TAB_UPLOADS">
+			<field name="upload_extensions" type="text" label="COM_PESCWEBFORM_FIELD_UPLOAD_EXT" description="COM_PESCWEBFORM_FIELD_UPLOAD_EXT_DESC" default="pdf,jpg,jpeg,png,webp,doc,docx,xls,xlsx,odt,ods,txt" filter="string" />
+			<field name="upload_maxsize" type="number" label="COM_PESCWEBFORM_FIELD_UPLOAD_MAX" description="COM_PESCWEBFORM_FIELD_UPLOAD_MAX_DESC" default="5" min="1" filter="integer" />
+		</fieldset>
+	</fields>
+</form>
