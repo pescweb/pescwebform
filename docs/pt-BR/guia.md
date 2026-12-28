@@ -48,5 +48,5 @@ Em servidores **Nginx** bloqueie a pasta: `location ^~ /media/com_pescwebform_up
 
 ## 8. Perguntas frequentes
 - **O e-mail não chegou.** Veja o *Status do e-mail* do envio e a seção 2.
-- **Posso desinstalar?** Sim. As tabelas do componente são removidas (os envios são apagados). Faça backup antes.
+- **Posso desinstalar?** Sim. Por padrão os formulários, envios e anexos são **mantidos**, então reinstalar não perde nada. Para apagar tudo ao desinstalar, ligue *Apagar todos os dados ao desinstalar* em *PescWebForm → Opções* e **salve antes** de desinstalar.
 - **Como apoiar o projeto?** Pelo cartão de apoio no administrador (Pix, PayPal ou Mercado Pago).

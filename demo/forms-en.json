@@ -1,0 +1,329 @@
+{
+  "generator": "pescwebform",
+  "version": 1,
+  "exported": "2026-12-23T00:00:00+00:00",
+  "forms": [
+    {
+      "title": "Demo - Contact",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Full name",
+          "name": "full_name",
+          "required": true,
+          "placeholder": "Your name",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "email",
+          "label": "E-mail",
+          "name": "email",
+          "required": true,
+          "placeholder": "you@example.com",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "tel",
+          "label": "Phone / WhatsApp",
+          "name": "phone",
+          "required": false,
+          "placeholder": "(71) 99999-9999",
+          "help": "Optional",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "select",
+          "label": "Subject",
+          "name": "subject",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Question",
+            "Quote",
+            "Support",
+            "Other"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Message",
+          "name": "message",
+          "required": true,
+          "placeholder": "Write here",
+          "help": "Tell us how we can help.",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "content",
+          "label": "",
+          "name": "notice",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": "<p><small>Demo form: data is for testing and wiped periodically.</small></p>"
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Send message",
+        "success_message": "Thank you! Your test message was recorded.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    },
+    {
+      "title": "Demo - Proof of purchase",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Full name",
+          "name": "full_name",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "email",
+          "label": "E-mail",
+          "name": "email",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "tel",
+          "label": "WhatsApp",
+          "name": "whatsapp",
+          "required": true,
+          "placeholder": "(71) 99999-9999",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "checkboxes",
+          "label": "Product purchased",
+          "name": "product_purchased",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Apps",
+            "Systems",
+            "Websites",
+            "Other"
+          ],
+          "text": ""
+        },
+        {
+          "type": "text",
+          "label": "Product name",
+          "name": "product_name",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "file",
+          "label": "Proof of purchase (if any)",
+          "name": "proof_of_purchase",
+          "required": false,
+          "placeholder": "",
+          "help": "Upload a PDF or an image (up to 2 MB).",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "radio",
+          "label": "Payment type",
+          "name": "payment_type",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "PIX",
+            "CARD",
+            "BANK TRANSFER",
+            "CASH"
+          ],
+          "text": ""
+        },
+        {
+          "type": "radio",
+          "label": "Have you already paid?",
+          "name": "already_paid",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Questions",
+          "name": "questions",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Send proof of purchase",
+        "success_message": "Thank you for your purchase.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    },
+    {
+      "title": "Demo - Sign-up with CPF, CNPJ and CEP",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Full name",
+          "name": "full_name",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cpf",
+          "label": "CPF (Brazilian tax ID)",
+          "name": "cpf",
+          "required": true,
+          "placeholder": "000.000.000-00",
+          "help": "The check digits are validated.",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cnpj",
+          "label": "CNPJ (Brazilian company ID, optional)",
+          "name": "cnpj",
+          "required": false,
+          "placeholder": "00.000.000/0000-00",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cep",
+          "label": "CEP (postal code)",
+          "name": "cep",
+          "required": true,
+          "placeholder": "00000-000",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "date",
+          "label": "Date of birth",
+          "name": "date_of_birth",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "text",
+          "label": "City",
+          "name": "city",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "checkboxes",
+          "label": "Services of interest",
+          "name": "services_of_interest",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Websites",
+            "Apps",
+            "Management systems",
+            "Support"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Notes",
+          "name": "notes",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Send sign-up",
+        "success_message": "Test sign-up received.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    }
+  ]
+}

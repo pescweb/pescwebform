@@ -1,2 +1,1 @@
-DROP TABLE IF EXISTS `#__pescwebform_submissions`;
-DROP TABLE IF EXISTS `#__pescwebform_forms`;
+-- Não usado: a limpeza na desinstalação é feita por script.php (opção 'Apagar dados ao desinstalar').

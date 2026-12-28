@@ -29,3 +29,6 @@ Select forms and click **Export** (`.json`, recipients are not included). **Impo
 ## 7. Attachment security
 Files are stored in `media/com_pescwebform_uploads` with random names and a `.dat` extension, downloadable only from the
 administrator. On **Nginx**, deny that folder: `location ^~ /media/com_pescwebform_uploads/ { deny all; }`.
+
+## 8. Uninstalling
+By default your forms, submissions and attachments are **kept** when you uninstall, so reinstalling loses nothing. To delete everything, turn on *Delete all data when uninstalling* in *PescWebForm → Options* and **save it before** uninstalling.

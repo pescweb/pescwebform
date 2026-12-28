@@ -1,0 +1,329 @@
+{
+  "generator": "pescwebform",
+  "version": 1,
+  "exported": "2026-12-21T00:00:00+00:00",
+  "forms": [
+    {
+      "title": "Demo - Contato",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Nome completo",
+          "name": "nome",
+          "required": true,
+          "placeholder": "Seu nome",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "email",
+          "label": "E-mail",
+          "name": "email",
+          "required": true,
+          "placeholder": "voce@exemplo.com",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "tel",
+          "label": "Telefone / WhatsApp",
+          "name": "telefone",
+          "required": false,
+          "placeholder": "(71) 99999-9999",
+          "help": "Opcional",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "select",
+          "label": "Assunto",
+          "name": "assunto",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Dúvida",
+            "Orçamento",
+            "Suporte",
+            "Outro"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Mensagem",
+          "name": "mensagem",
+          "required": true,
+          "placeholder": "Escreva aqui",
+          "help": "Conte como podemos ajudar.",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "content",
+          "label": "",
+          "name": "aviso",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": "<p><small>Formulário de demonstração: os dados são de teste e apagados periodicamente.</small></p>"
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Enviar mensagem",
+        "success_message": "Obrigado! Sua mensagem de teste foi registrada.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    },
+    {
+      "title": "Demo - Comprovação de compra",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Nome completo",
+          "name": "nome",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "email",
+          "label": "E-mail",
+          "name": "email",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "tel",
+          "label": "WhatsApp",
+          "name": "whatsapp",
+          "required": true,
+          "placeholder": "(71) 99999-9999",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "checkboxes",
+          "label": "Produto adquirido",
+          "name": "produto_adquirido",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Aplicativos",
+            "Sistemas",
+            "Sites",
+            "Outros"
+          ],
+          "text": ""
+        },
+        {
+          "type": "text",
+          "label": "Nome do produto",
+          "name": "nome_do_produto",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "file",
+          "label": "Comprovante (caso tenha)",
+          "name": "comprovante",
+          "required": false,
+          "placeholder": "",
+          "help": "Envie um PDF ou imagem.",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "radio",
+          "label": "Tipo de pagamento",
+          "name": "tipo_de_pagamento",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "PIX",
+            "CARTÃO",
+            "TRANSFERENCIA",
+            "A VISTA"
+          ],
+          "text": ""
+        },
+        {
+          "type": "radio",
+          "label": "Já efetuou o pagamento?",
+          "name": "ja_efetuou_o_pagamento",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "SIM",
+            "NÃO"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Dúvidas",
+          "name": "duvidas",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Comprovação de Compra",
+        "success_message": "Obrigado pela aquisição dos produtos e serviços.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    },
+    {
+      "title": "Demo - Cadastro com CPF, CNPJ e CEP",
+      "fields": [
+        {
+          "type": "text",
+          "label": "Nome completo",
+          "name": "nome",
+          "required": true,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cpf",
+          "label": "CPF",
+          "name": "cpf",
+          "required": true,
+          "placeholder": "000.000.000-00",
+          "help": "Validação dos dígitos verificadores.",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cnpj",
+          "label": "CNPJ (opcional)",
+          "name": "cnpj",
+          "required": false,
+          "placeholder": "00.000.000/0000-00",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "cep",
+          "label": "CEP",
+          "name": "cep",
+          "required": true,
+          "placeholder": "00000-000",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "date",
+          "label": "Data de nascimento",
+          "name": "data_de_nascimento",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "text",
+          "label": "Cidade",
+          "name": "cidade",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        },
+        {
+          "type": "checkboxes",
+          "label": "Serviços de interesse",
+          "name": "servicos_de_interesse",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [
+            "Sites",
+            "Aplicativos",
+            "Sistemas de gestão",
+            "Suporte"
+          ],
+          "text": ""
+        },
+        {
+          "type": "textarea",
+          "label": "Observações",
+          "name": "observacoes",
+          "required": false,
+          "placeholder": "",
+          "help": "",
+          "options": [],
+          "text": ""
+        }
+      ],
+      "params": {
+        "email_to": "",
+        "email_cc": "",
+        "email_bcc": "",
+        "email_subject": "",
+        "attach_to_email": 0,
+        "send_autoresponse": 0,
+        "autoresponse_subject": "",
+        "autoresponse_message": "",
+        "submit_label": "Enviar cadastro",
+        "success_message": "Cadastro de teste recebido.",
+        "redirect_url": "",
+        "rate_limit": 30,
+        "captcha": 0,
+        "show_credit": 1,
+        "upload_extensions": "pdf,jpg,jpeg,png,webp",
+        "upload_maxsize": 2
+      }
+    }
+  ]
+}

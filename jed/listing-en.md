@@ -1,11 +1,11 @@
 # JED listing draft — PescWebForm (English)
 
 **Name:** PescWebForm
-**Type:** Component · **License:** GNU/GPL v2 or later · **Price:** Free
+**Type:** Component · **License:** GNU/GPL v2 or later · **Version:** 1.0.0 · **Price:** Free
 **Compatibility:** Joomla 5, Joomla 6 · PHP 8.1+
 **Category:** Forms (Contact & Feedback) — confirm the exact name in the JED submission form
 **Languages:** English, Brazilian Portuguese
-**Contains backlink to the developer:** Yes (optional, off by default, link to https://pescweb.com on the public form; credit in the administrator)
+**Contains backlink to the developer:** Yes (one link to https://pescweb.com: optional and off by default on the public form, plus the credit line in the administrator)
 
 ## Short description (one line)
 Free form builder for Joomla 5/6: create forms with custom fields, receive submissions in the administrator, protected attachments, automatic e-mails and CSV export.

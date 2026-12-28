@@ -152,10 +152,10 @@ class FormModel extends BaseDatabaseModel
         try {
             $status = $this->sendMails($form, $data, $reference, $ip);
         } catch (\Throwable $e) {
-            $status = 'erro: ' . $e->getMessage();
+            $status = 'error: ' . $e->getMessage();
         }
 
-        if (stripos($status, 'falhou') !== false || stripos($status, 'erro') !== false) {
+        if (stripos($status, 'failed') !== false || stripos($status, 'error') !== false) {
             Log::add('E-mail (' . $reference . '): ' . $status, Log::WARNING, 'com_pescwebform');
         }
 
@@ -357,9 +357,9 @@ class FormModel extends BaseDatabaseModel
 
         try {
             $ok       = $mailer->Send();
-            $status[] = $ok === true ? 'admin: ok (' . implode(', ', $to) . ')' : 'admin: falhou ' . $mailer->ErrorInfo;
+            $status[] = $ok === true ? 'admin: ok (' . implode(', ', $to) . ')' : 'admin: failed ' . $mailer->ErrorInfo;
         } catch (\Throwable $e) {
-            $status[] = 'admin: falhou ' . $e->getMessage();
+            $status[] = 'admin: failed ' . $e->getMessage();
         }
 
         // 2) Cópia para quem enviou (usa o primeiro campo de e-mail preenchido).
@@ -374,9 +374,9 @@ class FormModel extends BaseDatabaseModel
 
             try {
                 $ok       = $reply->Send();
-                $status[] = $ok === true ? 'cliente: ok' : 'cliente: falhou ' . $reply->ErrorInfo;
+                $status[] = $ok === true ? 'customer: ok' : 'customer: failed ' . $reply->ErrorInfo;
             } catch (\Throwable $e) {
-                $status[] = 'cliente: falhou ' . $e->getMessage();
+                $status[] = 'customer: failed ' . $e->getMessage();
             }
         }
 

@@ -14,6 +14,8 @@ Legenda: ✅ pronto · 🔧 você faz · 🧪 testar · 📝 depende de decisão
 | Sem criptografia, ofuscação, limite por domínio (C2.1) | ✅ |
 | Sem "Joomla" no nome (Marca/B1, A4) | ✅ "PescWebForm" |
 | Idiomas pt-BR e en-GB | ✅ |
+| Versão final, não de teste (D2-5) | ✅ 1.0.0 |
+| Desinstalar sem erros no site e no administrador (D4) | ✅ testado no Joomla 5 e 6; por padrão os dados são mantidos |
 
 ## Etapa 1 — Repositório no GitHub 🔧
 1. Crie o repositório `pescwebform` (público) e envie esta pasta.
@@ -51,9 +53,9 @@ Confira no JED se "PescWebForm" já existe (nomes não podem conflitar) e leia a
 2. Preencha com `jed/listing-en.md` (o JED é em inglês) e envie o zip, os prints e os links.
 3. Pontos de atenção que o revisor pode apontar (e como estamos):
    - **Backlink (C2.3-6):** regra: no máximo um backlink, para o site de distribuição do desenvolvedor, removível pelo usuário e sinalizado no anúncio
-     ("Contains backlink to the developer"). No site público só existe um link opcional, desligado por padrão. No administrador há o crédito
-     com 2 links (PescWeb e Claude IA); eu li antes que links na área administrativa não são limitados, mas a lista fala em um só.
-     Se o revisor questionar, deixe só o link da PescWeb e o texto "Claude IA" sem link. Os textos de crédito ficam em `CreditHelper.php`.
+     ("Contains backlink to the developer"). Na 1.0.0 o crédito do administrador tem **um único link** (pescweb.com) e "Claude IA" aparece como
+     texto simples. No site público só existe um link opcional, desligado por padrão. Para voltar a linkar o Claude IA depois da aprovação,
+     mude `LINK_CLAUDE` para `true` em `CreditHelper.php` (e avise na ficha do anúncio).
    - **Doação:** o cartão de apoio (Pix, PayPal, Mercado Pago) só aparece no administrador. Confirme na hora do cadastro se há regra específica sobre doações.
    - **Versão Pro futura (C2.3-4):** se um dia existir uma versão paga *não GPL*, o anúncio gratuito **não pode** mencionar os recursos dela. Se a Pro for GPL, liste-a à parte.
 4. Aguarde a revisão; corrija o que apontarem e reenvie.
